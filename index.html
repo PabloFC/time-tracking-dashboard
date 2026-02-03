@@ -11,6 +11,13 @@
       sizes="32x32"
       href="./images/favicon-32x32.png"
     />
+    <!-- RUBIK FONT -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="style.css" />
 
     <title>Frontend Mentor | Time tracking dashboard</title>
@@ -20,13 +27,24 @@
   <body>
     <section>
       <div class="container">
-        <div class="card">Jeremy Robson</div>
-        <div class="card">32</div>
-        <div class="card">10</div>
-        <div class="card">4</div>
-        <div class="card">4</div>
-        <div class="card">5</div>
-        <div class="card">2</div>
+        <div class="card user">
+          <div class="card-body">
+            <img src="./images/image-jeremy.png" alt="Jeremy " />
+            <p>Report for</p>
+            <h3>Jeremy Robson</h3>
+          </div>
+          <div class="card-footer">
+            <p>Daily</p>
+            <p>Weekly</p>
+            <p>Monthly</p>
+          </div>
+        </div>
+        <div class="card work">32</div>
+        <div class="card play">10</div>
+        <div class="card study">4</div>
+        <div class="card exercise">4</div>
+        <div class="card social">5</div>
+        <div class="card selfcare">2</div>
       </div>
     </section>
   </body>
